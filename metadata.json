@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Lens - AI-Powered Photography Portfolio",
+  "description": "A high-end, responsive photography portfolio featuring an AI-driven bio generator and image analysis tools powered by Gemini 3.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
